@@ -6,6 +6,8 @@ memory and it stays valid throughout the lifetime of the game.
 This demo shows how gameplay bugs can arise when entities store
 references to each other by using pointers.
 
+A good explanation by Jonathan Blow of the problem is to be found here: [https://youtu.be/G_49lFHdoHU](https://youtu.be/G_49lFHdoHU) 
+
 
 ## The game rules
 
